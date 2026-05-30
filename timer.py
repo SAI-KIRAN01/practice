@@ -16,7 +16,7 @@ def add(x,y):
     """This is a Doc String"""
     su = 0
     for i in range(1, x + y + 1):
-        su+=1
+        su+=i
     return su
 
 add(10,20)
